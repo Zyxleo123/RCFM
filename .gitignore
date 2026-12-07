@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Generated: data, model environments, derived specs, outputs and logs.
+data/
+envs/
+artifacts/
+results/
+logs/
+*.h5ad
+*.h5ad.tmp
